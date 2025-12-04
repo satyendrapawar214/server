@@ -1,0 +1,7 @@
+services:
+  - name: sensor-dashboard-server
+    type: web
+    runtime: python
+    region: singapore
+    buildCommand: "pip install -r requirements.txt"
+    startCommand: "gunicorn app:app --bind 0.0.0.0:$PORT"
